@@ -20,8 +20,8 @@ My work has been published in top-tier (CCF-A/B) conferences and journals, inclu
 
 Education
 ======
-- Ph.D. in Information and Communication Engineering, Shanghai Jiao Tong University, 2025 (Direct Ph.D. Program).
-- B.Eng. in Communication Engineering, Xidian University, 2019 (Outstanding Engineer Experimental Class).
+- Ph.D. in Information and Communication Engineering, Shanghai Jiao Tong University, 2025.
+- B.Eng. in Communication Engineering, Xidian University, 2019.
 
 
 Research Interests
