@@ -10,7 +10,7 @@ redirect_from:
 
 
 I am Bowen Jiang, an Assistant Professor at the [School of Computer and Artificial Intelligence, Zhengzhou University](https://www7.zzu.edu.cn/csai/) . I received my Ph.D. in Engineering from Shanghai Jiao Tong University, where I was deeply honored to be advised by Prof. [Bo Jiang](https://jhc.sjtu.edu.cn/~bjiang/) . During my doctoral studies, I was affiliated with the [Institute of Data Intelligence](https://dirc.sjtu.edu.cn/) and the [John Hopcroft Center for Computer Science](https://jhc.sjtu.edu.cn/).
-My work has been published in top-tier (CCF-A/B) conferences and journals, including NeurIPS, ICML, IEEE INFOCOM, EMNLP, and Performance Evaluation.
+My work has been published in top-tier (CCF-A/B) conferences and journals, including NeurIPS, ICML, INFOCOM, EMNLP, and Performance Evaluation.
 
 
 Education
@@ -29,7 +29,7 @@ My research focuses on two main areas: (1) **sequential decision-making theory a
 
 <span style="color: red;">News</span>
 ======
-- <span style="color: red; font-weight: bold;">【2026.12】 One first-author paper has been accepted by IEEE INFOCOM 2027!</span>
+- <span style="color: red; font-weight: bold;">【2026.12】 One first-author paper has been accepted by INFOCOM 2027!</span>
 - <span style="color: red; font-weight: bold;">【2026. 9】 One first-author paper has been accepted by NeurIPS 2026!</span>
 
 Teaching
