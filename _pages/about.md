@@ -12,16 +12,17 @@ redirect_from:
 I am Bowen Jiang, an Assistant Professor at the [School of Computer and Artificial Intelligence, Zhengzhou University](https://www7.zzu.edu.cn/csai/) . I received my Ph.D. in Engineering from Shanghai Jiao Tong University, where I was deeply honored to be advised by Prof. [Bo Jiang](https://jhc.sjtu.edu.cn/~bjiang/) . During my doctoral studies, I was affiliated with the [Institute of Data Intelligence](https://dirc.sjtu.edu.cn/) and the [John Hopcroft Center for Computer Science](https://jhc.sjtu.edu.cn/).
 My work has been published in top-tier (CCF-A/B) conferences and journals, including NeurIPS, ICML, IEEE INFOCOM, EMNLP, and Performance Evaluation.
 
+
 Education
 ======
- - 2019 - 2025, Shanghai Jiao Tong University, Information and Communication Engineering, Ph.D Degree.
- - 2015 - 2019,  Xidian University, Communication Engineering,  Bachelor Degree.
+- Ph.D. in Information and Communication Engineering, Shanghai Jiao Tong University, 2025 (Direct Ph.D. Program).
+- B.Eng. in Communication Engineering, Xidian University, 2019 (Outstanding Engineer Experimental Class).
 
 
 Research Interests
 ======
 
-My research focuses on two main areas: (1) **sequential decision-making theory and algorithms**, including reinforcement learning, multi-armed bandits, and online knapsack problems; and (2) **semantic caching and edge intelligence for large language models (LLMs)**. 
+My research focuses on two main areas: (1) **sequential decision-making theory and algorithms**, including reinforcement learning, multi-armed bandits, and online knapsack problems; and (2) **semantic caching and edge intelligence for large language models**. 
 
 **Prospective Students**: I am looking for self-motivated undergraduate and graduate students interested in the areas above (or related topics) to join my research group. If you would like to work together, please feel free to reach out to me at **jiangbowen@zzu.edu.cn** with your CV and transcripts.
 
