@@ -13,6 +13,11 @@ I am Bowen Jiang, an Assistant Professor at the [School of Computer and Artifici
 My work has been published in top-tier (CCF-A/B) conferences and journals, including NeurIPS, ICML, INFOCOM, EMNLP, and Performance Evaluation.
 
 
+<span style="color: red;">News</span>
+======
+- <span style="color: red; font-weight: bold;">【2026.12】 One first-author paper has been accepted by INFOCOM 2027!</span>
+- <span style="color: red; font-weight: bold;">【2026. 9】 One first-author paper has been accepted by NeurIPS 2026!</span>
+
 Education
 ======
 - Ph.D. in Information and Communication Engineering, Shanghai Jiao Tong University, 2025 (Direct Ph.D. Program).
@@ -27,10 +32,6 @@ My research focuses on two main areas: (1) **sequential decision-making algorith
 **Prospective Students**: I am looking for self-motivated undergraduate and graduate students interested in the areas above (or related topics) to join my research group. If you would like to work together, please feel free to reach out to me at **jiangbowen@zzu.edu.cn** with your CV and transcripts.
 
 
-<span style="color: red;">News</span>
-======
-- <span style="color: red; font-weight: bold;">【2026.12】 One first-author paper has been accepted by INFOCOM 2027!</span>
-- <span style="color: red; font-weight: bold;">【2026. 9】 One first-author paper has been accepted by NeurIPS 2026!</span>
 
 Teaching
 ======
