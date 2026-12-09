@@ -22,7 +22,7 @@ Education
 Research Interests
 ======
 
-My research focuses on two main areas: (1) **sequential decision-making theory and algorithms**, including reinforcement learning, multi-armed bandits, and online knapsack problems; and (2) **semantic caching and edge intelligence for large language models**. 
+My research focuses on two main areas: (1) **sequential decision-making algorithms and theory**, including reinforcement learning, multi-armed bandits, and online knapsack problems; and (2) **semantic caching and edge intelligence for large language models**. 
 
 **Prospective Students**: I am looking for self-motivated undergraduate and graduate students interested in the areas above (or related topics) to join my research group. If you would like to work together, please feel free to reach out to me at **jiangbowen@zzu.edu.cn** with your CV and transcripts.
 
