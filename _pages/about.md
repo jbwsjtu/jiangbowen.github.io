@@ -10,23 +10,35 @@ redirect_from:
 
 
 I am Bowen Jiang, an Assistant Professor at the [School of Computer and Artificial Intelligence, Zhengzhou University](https://www7.zzu.edu.cn/csai/) . I received my Ph.D. in Engineering from Shanghai Jiao Tong University, where I was deeply honored to be advised by Prof. [Bo Jiang](https://jhc.sjtu.edu.cn/~bjiang/) . During my doctoral studies, I was affiliated with the [Institute of Data Intelligence](https://dirc.sjtu.edu.cn/) and the [John Hopcroft Center for Computer Science](https://jhc.sjtu.edu.cn/).
-
-My primary research interests lie in **online learning, multi-armed bandits, and caching algorithms**. My work has been published in top-tier (CCF-A/B) conferences and journals, including NeurIPS, ICML, EMNLP, and Performance Evaluation.
-
-**Prospective Students**: I am constantly looking for highly motivated students to work together on problems in but not limited to the aforementioned areas. Please email me with your CV and transcripts if you are interested. Students at both undergraduate and graduate levels are welcome! My email is **jiangbowen@zzu.edu.cn**.
-
-
-<span style="color: red;">News</span>
-======
-- <span style="color: red; font-weight: bold;">【2026.9】 One first-author paper has been accepted by NeurIPS 2026!</span>
+My work has been published in top-tier (CCF-A/B) conferences and journals, including NeurIPS, ICML, IEEE INFOCOM, EMNLP, and Performance Evaluation.
 
 Education
 ======
  - 2019 - 2025, Shanghai Jiao Tong University, Information and Communication Engineering, Ph.D Degree.
  - 2015 - 2019,  Xidian University, Communication Engineering,  Bachelor Degree.
 
+
+Research Interests
+======
+
+My research focuses on two main areas: (1) **sequential decision-making theory and algorithms**, including reinforcement learning, multi-armed bandits, and online knapsack problems; and (2) **semantic caching and edge intelligence for large language models (LLMs)**. 
+
+**Prospective Students**: I am looking for self-motivated undergraduate and graduate students interested in the areas above (or related topics) to join my research group. If you would like to work together, please feel free to reach out to me at **jiangbowen@zzu.edu.cn** with your CV and transcripts.
+
+
+<span style="color: red;">News</span>
+======
+- <span style="color: red; font-weight: bold;">【2026.12】 One first-author paper has been accepted by IEEE INFOCOM 2027!</span>
+- <span style="color: red; font-weight: bold;">【2026. 9】 One first-author paper has been accepted by NeurIPS 2026!</span>
+
+Teaching
+======
+- ZZU 153035: Machine Learning (Sophomore, Human-Cyber-Physical Innovation Class), Spring 2027
+- ZZU 154025: Multi-Agent Systems (Senior, Artificial Intelligence), Fall 2026
+
 Publication
 ======
+ - **Bowen Jiang**, Xulong Wen, Yibo Guo, Zhao Jin, Mingliang Xu, "Privacy-Preserving Collaborative Semantic Caching for Edge LLM Services", IEEE INFOCOM 2027, Honolulu, HI, USA. (CCF-A类会议)
  - **Bowen Jiang**, Chaofan Ma, Qi Li, Duo Wang, ”No-Regret Caching with Delayed Hits”, NeurIPS 2026, Sydney, Australia. (CCF A 类会议)
  - **Bowen Jiang**, Bo Jiang, Jian Li, Tao Lin, Xinbing Wang, Chenghu Zhou, ”Online Restless Bandits with Unobserved States”, ICML 2023, Honolulu, HI, USA.
 (CCF A 类会议)
