@@ -15,8 +15,8 @@ My work has been published in top-tier (CCF-A/B) conferences and journals, inclu
 
 <span style="color: red;">News</span>
 ======
-- <span style="color: red; font-weight: bold;">【2026.12】 One first-author paper has been accepted by INFOCOM 2027!</span>
-- <span style="color: red; font-weight: bold;">【2026. 9】 One first-author paper has been accepted by NeurIPS 2026!</span>
+- <span style="color: red; font-weight: bold;">【2026.12】 One first-author paper accepted by INFOCOM 2027!</span>
+- <span style="color: red; font-weight: bold;">【2026.09】 One first-author paper accepted by NeurIPS 2026!</span>
 
 Education
 ======
