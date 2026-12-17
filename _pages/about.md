@@ -10,11 +10,12 @@ redirect_from:
 
 
 I am Bowen Jiang, an Assistant Professor at the [School of Computer and Artificial Intelligence, Zhengzhou University](https://www7.zzu.edu.cn/csai/) . I received my Ph.D. in Engineering from Shanghai Jiao Tong University, where I was deeply honored to be advised by Prof. [Bo Jiang](https://jhc.sjtu.edu.cn/~bjiang/) . During my doctoral studies, I was affiliated with the [Institute of Data Intelligence](https://dirc.sjtu.edu.cn/) and the [John Hopcroft Center for Computer Science](https://jhc.sjtu.edu.cn/).
-My work has been published in top-tier (CCF-A/B) conferences and journals, including NeurIPS, ICML, INFOCOM, EMNLP, and Performance Evaluation.
+My work has been published in top-tier (CCF-A/B) conferences and journals, including NeurIPS, ICML, ICLR, INFOCOM, EMNLP, and Performance Evaluation.
 
 
 <span style="color: red;">News</span>
 ======
+- <span style="color: red; font-weight: bold;">【2026.12】 One first-author paper accepted by ICLR 2027!</span>
 - <span style="color: red; font-weight: bold;">【2026.12】 One first-author paper accepted by INFOCOM 2027!</span>
 - <span style="color: red; font-weight: bold;">【2026.09】 One first-author paper accepted by NeurIPS 2026!</span>
 
@@ -40,6 +41,7 @@ Teaching
 
 Publication
 ======
+- **Bowen Jiang**, Xulong Wen, Duo Wang, Zhao Jin, Mingliang Xu, "Graph-Discovering for Networked Restless Multi-Armed Bandits with Nonlinear Delayed Propagation", ICLR 2027, San Francisco, CA, USA. (CCF-A类会议)
  - **Bowen Jiang**, Xulong Wen, Yibo Guo, Zhao Jin, Mingliang Xu, "Privacy-Preserving Collaborative Semantic Caching for Edge LLM Services", IEEE INFOCOM 2027, Honolulu, HI, USA. (CCF-A类会议)
  - **Bowen Jiang**, Chaofan Ma, Qi Li, Duo Wang, ”No-Regret Caching with Delayed Hits”, NeurIPS 2026, Sydney, Australia. (CCF A 类会议)
  - **Bowen Jiang**, Bo Jiang, Jian Li, Tao Lin, Xinbing Wang, Chenghu Zhou, ”Online Restless Bandits with Unobserved States”, ICML 2023, Honolulu, HI, USA.
